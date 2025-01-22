@@ -1,0 +1,144 @@
+[1737559022.137][INFO]: Starting ChromeDriver 131.0.6778.264 (2d05e31515360f4da764174f7c448b33e36da871-refs/branch-heads/6778@{#4323}) on port 36344
+[1737559022.137][INFO]: Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+[1737559022.147][INFO]: ChromeDriver was started successfully on port 36344
+[1737559022.944][INFO]: [d607632406fca4c5942065ae55be24ba] COMMAND InitSession {
+   "capabilities": {
+      "firstMatch": [ {
+         "browserName": "chrome",
+         "goog:chromeOptions": {
+            "args": [ "--remote-allow-origins=*" ],
+            "binary": "C:\\Users\\Himanshu Pandey\\AppData\\Local\\Google\\Chrome\\Application\\chrome.exe",
+            "extensions": [  ]
+         },
+         "goog:loggingPrefs": {
+            "browser": "ALL",
+            "driver": "ALL"
+         }
+      } ]
+   }
+}
+[1737559022.947][INFO]: Populating Preferences file: {
+   "alternate_error_pages": {
+      "enabled": false
+   },
+   "autofill": {
+      "enabled": false
+   },
+   "browser": {
+      "check_default_browser": false
+   },
+   "distribution": {
+      "import_bookmarks": false,
+      "import_history": false,
+      "import_search_engine": false,
+      "make_chrome_default_for_user": false,
+      "skip_first_run_ui": true
+   },
+   "dns_prefetching": {
+      "enabled": false
+   },
+   "profile": {
+      "content_settings": {
+         "pattern_pairs": {
+            "https://*,*": {
+               "media-stream": {
+                  "audio": "Default",
+                  "video": "Default"
+               }
+            }
+         }
+      },
+      "default_content_setting_values": {
+         "geolocation": 1
+      },
+      "default_content_settings": {
+         "geolocation": 1,
+         "mouselock": 1,
+         "notifications": 1,
+         "popups": 1,
+         "ppapi-broker": 1
+      },
+      "password_manager_enabled": false
+   },
+   "safebrowsing": {
+      "enabled": false
+   },
+   "search": {
+      "suggest_enabled": false
+   },
+   "translate": {
+      "enabled": false
+   }
+}
+[1737559022.948][INFO]: Populating Local State file: {
+   "background_mode": {
+      "enabled": false
+   },
+   "ssl": {
+      "rev_checking": {
+         "enabled": false
+      }
+   }
+}
+[1737559022.952][INFO]: ChromeDriver supports communication with Chrome via pipes. This is more reliable and more secure.
+[1737559022.952][INFO]: Use the --remote-debugging-pipe Chrome switch instead of the default --remote-debugging-port to enable this communication mode.
+[1737559022.955][INFO]: Launching chrome: "C:\Users\Himanshu Pandey\AppData\Local\Google\Chrome\Application\chrome.exe" --allow-pre-commit-input --disable-background-networking --disable-backgrounding-occluded-windows --disable-client-side-phishing-detection --disable-default-apps --disable-hang-monitor --disable-popup-blocking --disable-prompt-on-repost --disable-sync --enable-automation --enable-logging --log-level=0 --no-first-run --no-service-autorun --password-store=basic --remote-allow-origins=* --remote-debugging-port=0 --test-type=webdriver --use-mock-keychain --user-data-dir="C:\Users\HIMANS~1\AppData\Local\Temp\scoped_dir11752_322456747" data:,
+[1737559024.264][INFO]: resolved localhost to ["::1","127.0.0.1"]
+[1737559024.288][INFO]: [d607632406fca4c5942065ae55be24ba] RESPONSE InitSession {
+   "capabilities": {
+      "acceptInsecureCerts": false,
+      "browserName": "chrome",
+      "browserVersion": "131.0.6778.265",
+      "chrome": {
+         "chromedriverVersion": "131.0.6778.264 (2d05e31515360f4da764174f7c448b33e36da871-refs/branch-heads/6778@{#4323})",
+         "userDataDir": "C:\\Users\\HIMANS~1\\AppData\\Local\\Temp\\scoped_dir11752_322456747"
+      },
+      "fedcm:accounts": true,
+      "goog:chromeOptions": {
+         "debuggerAddress": "localhost:64810"
+      },
+      "networkConnectionEnabled": false,
+      "pageLoadStrategy": "normal",
+      "platformName": "windows",
+      "proxy": {
+      },
+      "setWindowRect": true,
+      "strictFileInteractability": false,
+      "timeouts": {
+         "implicit": 0,
+         "pageLoad": 300000,
+         "script": 30000
+      },
+      "unhandledPromptBehavior": "dismiss and notify",
+      "webauthn:extension:credBlob": true,
+      "webauthn:extension:largeBlob": true,
+      "webauthn:extension:minPinLength": true,
+      "webauthn:extension:prf": true,
+      "webauthn:virtualAuthenticators": true
+   },
+   "sessionId": "d607632406fca4c5942065ae55be24ba"
+}
+[1737559024.788][INFO]: [d607632406fca4c5942065ae55be24ba] COMMAND MaximizeWindow {
+}
+[1737559024.788][INFO]: Waiting for pending navigations...
+[1737559024.793][INFO]: Done waiting for pending navigations. Status: ok
+[1737559024.844][INFO]: Waiting for pending navigations...
+[1737559024.845][INFO]: Done waiting for pending navigations. Status: ok
+[1737559024.845][INFO]: [d607632406fca4c5942065ae55be24ba] RESPONSE MaximizeWindow {
+   "height": 876,
+   "width": 1616,
+   "x": -8,
+   "y": -8
+}
+[1737559024.895][INFO]: [d607632406fca4c5942065ae55be24ba] COMMAND Navigate {
+   "url": "https://flipkart.com/"
+}
+[1737559024.895][INFO]: Waiting for pending navigations...
+[1737559024.915][INFO]: Done waiting for pending navigations. Status: ok
+[1737559025.931][INFO]: Waiting for pending navigations...
+[1737559029.366][INFO]: Done waiting for pending navigations. Status: ok
+[1737559029.366][INFO]: [d607632406fca4c5942065ae55be24ba] RESPONSE Navigate
+[1737559029.408][INFO]: [d607632406fca4c5942065ae55be24ba] COMMAND CloseWindow {
+}
+[1737559029.566][SEVERE]: Unable to receive message from renderer
+[1737559030.087][INFO]: [d607632406fca4c5942065ae55be24ba] RESPONSE CloseWindow [  ]
