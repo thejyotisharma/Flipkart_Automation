@@ -22,7 +22,7 @@ public class Wrappers {
      * Write your selenium wrappers here
      */
 
-    public static void click(FluentWait<ChromeDriver> wait, String xpath){
+    public static void click(WebDriverWait wait, String xpath){
         wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath(xpath))).click();
     }
 
@@ -34,15 +34,15 @@ public class Wrappers {
         }
     }
 
-    public static void clear(FluentWait<ChromeDriver> wait, String xpath) {
+    public static void clear(WebDriverWait wait, String xpath) {
         wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath(xpath))).clear();
     }
 
-    public static void sendKeys(FluentWait<ChromeDriver> wait, String xpath, String text) {
+    public static void sendKeys(WebDriverWait wait, String xpath, String text) {
         wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath(xpath))).sendKeys(text);
     }
 
-    public static void sendKeys(FluentWait<ChromeDriver> wait, String xpath, Keys key) {
+    public static void sendKeys(WebDriverWait wait, String xpath, Keys key) {
         wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath(xpath))).sendKeys(key);
     }
 }

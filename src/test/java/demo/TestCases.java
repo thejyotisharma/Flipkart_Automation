@@ -24,8 +24,8 @@ import java.util.stream.Collectors;
 import static demo.wrappers.Wrappers.*;
 
 public class TestCases {
-    ChromeDriver driver;
-    FluentWait<ChromeDriver> wait;
+    WebDriver driver;
+    WebDriverWait wait;
 
     /*
      * TODO: Write your tests here with testng @Test annotation.
@@ -36,7 +36,7 @@ public class TestCases {
         driver.get("https://flipkart.com/");
         sendKeys(wait, "//input[@placeholder='Search for Products, Brands and More']", "Washing Machine");
         sendKeys(wait, "//input[@placeholder='Search for Products, Brands and More']", Keys.ENTER);
-        System.out.println("wait 2");
+        System.out.println("WebDriverWait 1");
         click(wait, "//div[text()='Popularity']");
         sleepFor2();
         System.out.println("Selected popularity");
@@ -64,7 +64,7 @@ public class TestCases {
         System.out.println("iPhone search");
 
         List<WebElement> percentOffDivs = wait.until(drv -> drv.findElements(By.xpath("//span[substring(text(), string-length(text()) - 4) = '% off']")));
-        System.out.println("wait 3");
+        System.out.println("WebDriverWait 2");
         for (WebElement span : percentOffDivs) {
             String precentage = span.getText().split("\\%")[0];
             if (Integer.parseInt(precentage) >= 5) {
@@ -86,7 +86,7 @@ public class TestCases {
         sendKeys(wait, xpathSearchBox, Keys.chord(Keys.CONTROL, "a"));
         sleepFor2();
         sendKeys(wait, xpathSearchBox, "Coffee Mug");
-        System.out.println("wait 4");
+        System.out.println("WebDriverWait 3");
         sendKeys(wait, xpathSearchBox, Keys.ENTER);
         sleepFor2();
         System.out.println("Coffee Mug search");
@@ -153,12 +153,7 @@ public class TestCases {
         driver = new ChromeDriver(options);
         driver.manage().window().maximize();
 
-
-
-        wait = new FluentWait<>(driver)
-                .withTimeout(Duration.ofSeconds(30))
-                .pollingEvery(Duration.ofSeconds(5))
-                .ignoring(Exception.class);
+        wait = new WebDriverWait(driver, Duration.ofSeconds(30));
     }
 
     @AfterTest
